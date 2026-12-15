@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background>
+        <shape android:shape="rectangle">
+            <gradient android:angle="90" android:startColor="#0A2537" android:endColor="#44B7B2" />
+        </shape>
+    </background>
+    <foreground>
+        <inset android:drawable="@drawable/sanseong_emblem" android:inset="23%" />
+    </foreground>
+</adaptive-icon>

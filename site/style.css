@@ -1,0 +1,63 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #fff2d9;
+  background: #091c23;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #fff0b5; outline-offset: 5px; }
+header, footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  padding: 0 clamp(16px, 5vw, 76px);
+  border-bottom: 1px solid #ae89514d;
+}
+header a { text-decoration: none; font-weight: 700; }
+nav { display: flex; gap: clamp(12px, 3vw, 32px); }
+.hero {
+  display: grid;
+  align-items: center;
+  min-height: min(660px, 78svh);
+  padding: clamp(28px, 7vw, 100px) clamp(16px, 6vw, 84px);
+  background: linear-gradient(90deg, #091c23f5, #091c23b8 44%, #091c2345), url('/cover.jpg') center 43% / cover;
+}
+.hero-inner { max-width: 610px; }
+.version { color: #ffdb93; font-weight: 700; letter-spacing: .08em; }
+h1 { margin: 0; }
+h1 img { display: block; width: min(100%, 540px); height: auto; }
+.pitch { font-size: clamp(19px, 3vw, 30px); line-height: 1.45; font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.actions a {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid #ddb371;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 750;
+}
+.primary { color: #251604; background: #f2c577; }
+.secondary { background: #09232e; }
+.note { font-size: .88rem; color: #ecdfc9; line-height: 1.55; }
+.preview {
+  display: grid;
+  grid-template-columns: minmax(180px, .55fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  max-width: 1160px;
+  margin: auto;
+  padding: 48px 24px;
+}
+.preview p { max-width: 36ch; color: #e5d8c0; line-height: 1.7; }
+video { width: 100%; border: 1px solid #ae8951; border-radius: 8px; }
+footer { border: 0; border-top: 1px solid #ae89514d; }
+@media (max-width: 650px) {
+  .hero { background-image: linear-gradient(0deg, #091c23, #091c2360), url('/cover.jpg'); align-items: end; }
+  .preview { grid-template-columns: 1fr; gap: 8px; padding: 24px 16px; }
+}

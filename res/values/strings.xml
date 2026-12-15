@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">산성의 깃발</string>
+    <color name="ink">#152A29</color>
+    <color name="brass">#E8BE7C</color>
+</resources>
